@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/navigation">
+        <file>leftArrow.png</file>
+        <file>rightArrow.png</file>
+        <file>Docs/icons and logos/GrandTourLogo.ico</file>
+    </qresource>
+</RCC>
